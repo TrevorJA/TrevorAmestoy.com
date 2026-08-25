@@ -1,5 +1,5 @@
 ---
-title: 'Custom Model Context Protocols to Improve LLM Supported Code Development
+title: 'Custom Model Context Protocols to Improve LLM Supported Code Development'
 date: 2026-03-03
 permalink: /posts/2026/03/CustomMCP/
 tags:
@@ -61,7 +61,7 @@ Anthropic's MCP standard was quickly adopted, and [soon even OpenAI had adopted 
 Rather than trying to cover all of the details here, I will hit a few key ideas but generally refer you to the MCP documentation site: [modelcontextprotocol.io](https://modelcontextprotocol.io/docs/getting-started/intro) 
 
 The diagram below is from the documentation, and shows how the MCP serves as a 'middle man' when connecting an LLM-based interfaces (left side) to external applications, datasets or code repositories (right side).  
-![[Use custom MCP implementations when working with model code - MCP diagram.png]]
+![Diagram of the Model Context Protocol architecture](/images/posts/mcp_diagram.png)
 Figure source [here.](https://modelcontextprotocol.io/docs/getting-started/intro) 
 
 Over the last year, I assumed MCPs were only useful for connecting to major applications like Google Drive or Slack. I had not considered the value of building a custom MCP for a local research codebase.
@@ -271,7 +271,7 @@ After seeing this prompt, Claude automatically recognized that it should use the
 
 It used 7 of the MCP tools to retrieve FFMP-specific implementation as well as details regarding different class objects defined in the model:
 
-![[Use custom MCP implementations when working with model code - claude using mcp.png]]
+![Claude Code using the custom Pywr-DRB MCP server](/images/posts/mcp_claude_using_mcp.png)
 
 After retrieving this information from the MCP, it them was able to respond: 
 

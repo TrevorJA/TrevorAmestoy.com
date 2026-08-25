@@ -120,7 +120,7 @@ ys = np.log(ys)
 
 At a glance, we see there is a reasonable linear relationship when working in the log space:
 
-![Prior model assumption](./images/PyMC-prior.png)
+![Prior model assumption](/images/posts/PyMC-prior.png)
 
 
 Two of the key features when building a model are:
@@ -200,7 +200,7 @@ plt.suptitle('90% Posterior Prediction Interval', fontsize=14)
 plt.show()
 ```
 
-![Posterior range of linear regression](./images/PyMC-posterior_predictions.png)
+![Posterior range of linear regression](/images/posts/PyMC-posterior_predictions.png)
 
 
 And there we have it!   The figure on the left shows the data and posterior prediction range in log-space, while the figure on the right is in non-log space.  

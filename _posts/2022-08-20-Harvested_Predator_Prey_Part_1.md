@@ -199,13 +199,13 @@ y_label = 'Harvest Effort ($z$)'
 plot_RBF_policy(x_range, x_label, y_range, y_label, RBF_params, nRBFs)
 ```
 
-![Exammple RBF policy curve](./images/rbf_example.png)
+![Exammple RBF policy curve](/images/posts/rbf_example.png)
 
 This policy does not make much intuitive sense... why should harvesting efforts be _decreased_ when the fish population is _large_? Well, that's because I chose these RBF parameter values randomly.  
 
 To demonstrate the flexibility of the RBF functions, and the variety of policy functions that can result from them, I generated a few (_n = 7_) policies using a random sample of parameter values. The parameter values were sampled from a uniform distribution over each parameters range: $c_i, b_i, w_i \in [0,1]$. Below is a plot of the resulting random policy functions:
 
-![Random RBF policy curves](./images/rbf_random_policies.png)
+![Random RBF policy curves](/images/posts/rbf_random_policies.png)
 
 Finding the sets of RBF parameter values that result in Pareto-optimal harvesting policies is the next step in this process!
 
@@ -706,7 +706,7 @@ plt.legend()
 plt.show()
 ```
 
-![Results of random seed analysis showing convergence](./images/pyborg_random_seeds.png)
+![Results of random seed analysis showing convergence](/images/posts/pyborg_random_seeds.png)
 
 
 ## Conclusion

@@ -10,6 +10,4 @@ location: "Albuquerque, New Mexico"
 
 The 2019 Peace Engineering Consortium was held at the University of New Mexico in partnership with the Global Engineering Deans Council, Sandia National Laboratory, Los Alamos National Laboratory, and Stanford's Peace Innovation Lab.  
 
-Here, I was a panelist on the Student Engagement and Leadership Panel.  
-
-I will take time to reflect on this event at another time, but this page will serve as a placeholder for now.
+As an undergraduate, I served as a panelist on the Student Engagement and Leadership Panel, discussing how engineering students can engage with their communities and take on leadership roles in service-oriented engineering projects.

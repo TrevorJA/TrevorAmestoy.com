@@ -1,5 +1,5 @@
 ---
-title: 'Daymet data retrieval in Python using the Planetary Computer
+title: 'Daymet data retrieval in Python using the Planetary Computer'
 date: 2025-03-10
 permalink: /posts/2025/03/DaymetRetrieval/
 tags:
@@ -228,7 +228,7 @@ To explain what's happening in this example:
 
 The [`example_load.py`](https://github.com/TrevorJA/PC_daymet_retrieval/blob/main/example_load.py) script shows how to use the `DayMetManager.load_netcdf()` functionality and plots the following visual of the average annual precipitation in the region:
 
-![[annual_prcp_temporal_avg.png|center|400]]
+<img src="/images/posts/daymet_annual_prcp_temporal_avg.png" width="400" alt="Temporal average of annual precipitation from Daymet">
 
 ## Wrap-up
 

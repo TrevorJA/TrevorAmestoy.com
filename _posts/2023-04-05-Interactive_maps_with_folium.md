@@ -16,7 +16,7 @@ I've had a lot of success using the [`folium`](https://python-visualization.gith
 
 In this post, I provide a demonstration on how to use the `folium` package to create an HTML based interactive map of a hydrologic watershed.
 
-![Comparing interactive vs static maps](./images/map_comparison.png)
+![Comparing interactive vs static maps](/images/posts/map_comparison.png)
 
 
 ## Folium: a quick introduction
@@ -35,7 +35,7 @@ To interact with the demo map directly, download the file here: [`basin_map.html
 
 Here is a brief video showcasing the interaction with the final map:
 
-![GIF showing interactive map](./images/interactive_map_usage.gif)
+![GIF showing interactive map](/images/posts/interactive_map_usage.gif)
 
 
 The [`folium_map_demo.ipynb`](https://github.com/TrevorJA/Folium_Interactive_Map_Demo/blob/main/folium_map_demo.ipynb) walks through the process shown below and will re-create the map shown above. You can create a similar plot for a different basin by changing the `station_id` number inside ['retrieve_basin_data.ipynb'](https://github.com/TrevorJA/Folium_Interactive_Map_Demo/blob/main/retrieve_basin_data.ipynb) to a specific USGS gauge of interest. 
@@ -140,7 +140,7 @@ folium.TileLayer('stamenterrain').add_to(geomap)
 
 Here is a side-by-side comparison of the four different tiles used in this demo:
 
-![Comparison of folium tile options](./images/compare_folium_tiles.png)
+![Comparison of folium tile options](/images/posts/compare_folium_tiles.png)
 
 
 #### Initializing feature groups (layers)

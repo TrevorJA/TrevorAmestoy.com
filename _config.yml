@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Trevor Amestoy"
 title_separator          : "-"
 name                     : &name "Trevor Amestoy"
-description              : &description "personal description"
+description              : &description "Trevor Amestoy - PhD Candidate at Cornell University studying water resource systems under deep uncertainty"
 url                      : https://trevoramestoy.com/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "/TrevorJA/TrevorAmestoy.com"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Trevor Amestoy"
   avatar           : "TrevorAmestoyHeadshot.jpg"
-  bio              : "PhD Student at Cornell University studying complex water systems"
+  bio              : "PhD Candidate at Cornell University studying water resource systems under deep uncertainty"
   location         : "Ithaca, NY"
   employer         : "Cornell University"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
@@ -103,7 +103,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : #"http://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0000-0002-1736-456X"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username

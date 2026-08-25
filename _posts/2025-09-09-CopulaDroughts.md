@@ -1,5 +1,5 @@
 ---
-title: 'Use of copulas to model joint probability of drought characteristics
+title: 'Use of copulas to model joint probability of drought characteristics'
 date: 2025-09-09
 permalink: /posts/2025/09/CopulaDroughts/
 tags:
@@ -74,7 +74,7 @@ Let's start by looking at the relationship between the transformed magnitude and
 sns.jointplot(data=df, x='severity', y='magnitude', kind="scatter", height=8, marginal_kws=dict(bins=50, fill=True))
 ```
 
-![[Use of Copula's for modeling joint probability of drought characteristics - joint scatter.png|center|300]]
+<img src="/images/posts/copula_joint_scatter.png" width="400" alt="Joint scatter of drought severity and duration with marginal histograms">
 
 As shown in the figure above, the distributions of the marginals (histograms on x- and y-axis) are clearly *not* the same distribution.   In this case, we cannot simply fit a multivariate gaussian model. The copula will be helpful to *link* the different distributions. 
 
@@ -145,7 +145,7 @@ plt.show()
 ```
 
 
-![[Use of Copula's for modeling joint probability of drought characteristics - marginal dists.png|center|500]]
+<img src="/images/posts/copula_marginal_dists.png" width="500" alt="Fitted marginal distributions">
 
 The figure above shows some pretty nice alignment.  Of course, if we had a larger sample size then the empirical data may be smoother.  Although, this seems good for our purposes and data. 
 
@@ -181,7 +181,7 @@ plt.show()
 ```
 
 
-![[Use of Copula's for modeling joint probability of drought characteristics - joint uniform marginals.png|center|500]]
+<img src="/images/posts/copula_joint_uniform_marginals.png" width="500" alt="Empirical copula with uniform marginals">
 
 Looking at the figure above, it appears that the fitted distributions result in nice uniformity of the CDF-transformed marginals.  
 
@@ -242,7 +242,7 @@ plt.tight_layout()
 plt.savefig("copula_diagnostics.png", dpi=300)
 ```
 
-![[Use of Copula's for modeling joint probability of drought characteristics - copula validation.png]]
+![Copula validation diagnostics](/images/posts/copula_validation.png)
 
 Lastly, we can use the copula to calculate the joint exceedance probability of a drought occurrence with a certain severity AND magnitude threshold.  
 

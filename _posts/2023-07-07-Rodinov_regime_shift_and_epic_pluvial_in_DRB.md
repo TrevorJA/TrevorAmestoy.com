@@ -23,7 +23,7 @@ When I saw this figure, several of my own questions came to mind:
 - Has the wet-regime continued after 2011 (end of study period)?
 - This regime shift was detected in precipitation, will it also be detected in streamflow data?
 
-![Pederson et al. Figure 1](./images/penderson_et_al_fig1b.jpg)
+![Pederson et al. Figure 1](/images/posts/penderson_et_al_fig1b.jpg)
 
 
 
@@ -200,7 +200,7 @@ In this study, I start by searching for regimes with an assumed minimum length o
 
 Running Rodionov's algorithm on the standardized streamflow data reveals a significant regime shift toward wetter conditions in 2003:
 
-![Results of regime detection](./images/regime_shifts_l10_p0.005.png)
+![Results of regime detection](/images/posts/regime_shifts_l10_p0.005.png)
 
 
 Notably, the 1970s regime shift reported by Pederson et al. (2013) is *not* detected in the streamflow timeseries, under the initial parameterization.  However, the authors also identified the 2003 regime shift toward wetter conditions, and the 2003 shift was the only shift they detected when analyzing *summer* precipitation (see lower timeseries in the Pederson figure earlier in this post).
@@ -212,7 +212,7 @@ Rather than specifying a single assumed minimum regime length, I re-ran the Rodi
 
 The figure below shows all of the different regimes determined to be significant across the range of different regime lengths.  I also added a measure of Found Frequency (lower row) which indicates how often a specific year contained a significant regime shift across the 30 instances of the search.
 
-![Regime shifts with different parameters](./images/regime_shifts_alt_params.png)
+![Regime shifts with different parameters](/images/posts/regime_shifts_alt_params.png)
 
 
 From the above analysis, we can see:
