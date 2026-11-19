@@ -1,0 +1,30 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+<p class="note">Also listed on <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.orcid }}">ORCID</a>.</p>
+
+<h2>Peer-reviewed journal articles</h2>
+
+<ol class="pub-list" reversed>
+{% for post in site.publications reversed %}
+<li>
+<div class="pub__cite">{% include citation.html link=true %}</div>
+{% include link-row.html links=post.links summary=post.url %}
+</li>
+{% endfor %}
+</ol>
+
+<h2>In review</h2>
+
+<ul class="pub-list pub-list--unnumbered">
+{% for m in site.data.manuscripts %}
+<li>
+<div class="pub__cite">{{ m.authors }} ({{ m.status }}). {{ m.title }}. <i>{{ m.venue }}</i>.</div>
+{% include link-row.html links=m.links %}
+</li>
+{% endfor %}
+</ul>

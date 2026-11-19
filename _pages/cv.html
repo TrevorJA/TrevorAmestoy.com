@@ -1,0 +1,185 @@
+---
+layout: archive
+title: "Curriculum Vitae"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+
+<div class="cv">
+
+<p class="cv-print-header"><strong>{{ site.author.name }}</strong> &middot; {{ site.author.email }} &middot; trevoramestoy.com</p>
+
+<h2>Education</h2>
+<ul class="entries">
+<li class="entry">
+<div class="entry__date">2021 &ndash; present</div>
+<div class="entry__body">
+<p class="entry__title">Ph.D. Candidate, Civil and Environmental Engineering</p>
+<p class="entry__meta">Cornell University, Ithaca, NY &middot; Environmental and Water Resources Systems &middot; Expected 2027</p>
+<ul>
+<li>Advisor: Prof. Patrick M. Reed, <a href="https://reed.cee.cornell.edu/">Reed Research Group</a></li>
+<li>Dissertation focus: understanding and managing risks to water resource systems in the Delaware River Basin under deeply uncertain future hydroclimatic and socioeconomic conditions</li>
+</ul>
+</div>
+</li>
+<li class="entry">
+<div class="entry__date">2023</div>
+<div class="entry__body">
+<p class="entry__title">M.S., Civil and Environmental Engineering</p>
+<p class="entry__meta">Cornell University, Ithaca, NY &middot; Advisor: Prof. Patrick M. Reed</p>
+</div>
+</li>
+<li class="entry">
+<div class="entry__date">2021</div>
+<div class="entry__body">
+<p class="entry__title">B.S., Civil Engineering</p>
+<p class="entry__meta">University of New Mexico, Albuquerque, NM &middot; Water resources concentration &middot; Minor in Interdisciplinary Liberal Arts</p>
+</div>
+</li>
+<li class="entry">
+<div class="entry__date">2017 &ndash; 2018</div>
+<div class="entry__body">
+<p class="entry__title">Study Abroad</p>
+<p class="entry__meta">University of Leeds, United Kingdom</p>
+</div>
+</li>
+</ul>
+
+<h2>Research &amp; Professional Experience</h2>
+<ul class="entries">
+<li class="entry">
+<div class="entry__date">2021 &ndash; present</div>
+<div class="entry__body">
+<p class="entry__title">Graduate Research Assistant and NSF Graduate Research Fellow</p>
+<p class="entry__meta">Cornell University, Reed Research Group</p>
+<ul>
+<li>Conducted water resource systems risk assessment in the Delaware River Basin (DRB), a heavily managed basin supplying over 14 million people across four states</li>
+<li>Developed a probabilistic streamflow reconstruction framework (prediction in ungauged basins with Bayesian bias correction) producing a 1,000-member ensemble of daily DRB streamflows for 1945&ndash;2023, extending the record to include the 1960s drought of record</li>
+<li>Co-developed <a href="https://github.com/Pywr-DRB/Pywr-DRB">Pywr-DRB</a>, an open-source water management simulation model of the DRB</li>
+<li>Led development of <a href="https://trevorja.github.io/SynHydro/">SynHydro</a>, a Python library for stochastic streamflow generation</li>
+<li>Applied exploratory modeling and scenario discovery to characterize water supply vulnerabilities under changing drought extremes</li>
+<li>Contributed to the U.S. Geological Survey's Integrated Hydro-Terrestrial Modeling (IHTM) effort through the Predictive Understanding of Multiscale Processes (PUMP) project</li>
+</ul>
+</div>
+</li>
+<li class="entry">
+<div class="entry__date">2020</div>
+<div class="entry__body">
+<p class="entry__title">Research Associate</p>
+<p class="entry__meta">U.S. Bureau of Reclamation, Brackish Groundwater National Desalination Research Facility</p>
+<ul>
+<li>Studied the feasibility of sustainable disposal of desalination concentrate in southern New Mexico</li>
+</ul>
+</div>
+</li>
+<li class="entry">
+<div class="entry__date">2019 &ndash; 2020</div>
+<div class="entry__body">
+<p class="entry__title">Undergraduate Research Assistant</p>
+<p class="entry__meta">University of New Mexico, Center for Water &amp; Environment &middot; Supervisor: Prof. Ricardo Gonz&aacute;lez-Pinz&oacute;n</p>
+<ul>
+<li>Studied nutrient dynamics in headwater streams of the Rio Grande</li>
+</ul>
+</div>
+</li>
+<li class="entry">
+<div class="entry__date">Summer 2019</div>
+<div class="entry__body">
+<p class="entry__title">Undergraduate Researcher, NSF Research Experience for Undergraduates</p>
+<p class="entry__meta">Virginia Tech, Institute for Critical Technology &amp; Applied Science</p>
+<ul>
+<li>Studied peatland soil and hydrology in the Great Dismal Swamp</li>
+<li>Contributed to <a href="https://doi.org/10.1002/hyp.14533">Word et al. (2022)</a>, <i>Hydrological Processes</i></li>
+</ul>
+</div>
+</li>
+<li class="entry">
+<div class="entry__date">2018</div>
+<div class="entry__body">
+<p class="entry__title">Transportation Planning Intern</p>
+<p class="entry__meta">Mid-Region Council of Governments, Albuquerque, NM</p>
+<ul>
+<li>Identified trends in pedestrian and cycling traffic and proposed improvements to cycling infrastructure in Albuquerque</li>
+</ul>
+</div>
+</li>
+</ul>
+
+<h2>Publications</h2>
+<h3>Peer-reviewed journal articles</h3>
+<ol class="pub-list" reversed>
+{% for post in site.publications reversed %}
+<li><div class="pub__cite">{% include citation.html link=true %}</div></li>
+{% endfor %}
+</ol>
+<h3>In review</h3>
+<ul class="pub-list pub-list--unnumbered">
+{% for m in site.data.manuscripts %}
+<li><div class="pub__cite">{{ m.authors }} ({{ m.status }}). {{ m.title }}. <i>{{ m.venue }}</i>.</div></li>
+{% endfor %}
+</ul>
+
+<h2>Presentations</h2>
+<ul class="entries">
+{% for post in site.talks reversed %}
+<li class="entry">
+<div class="entry__date">{{ post.date | date: "%b %Y" }}</div>
+<div class="entry__body">
+<p class="entry__title"><a href="{{ post.url }}">{{ post.title }}</a></p>
+{% if post.authors %}<p class="entry__meta entry__authors">{{ post.authors }}</p>{% endif %}
+<p class="entry__meta">{{ post.type }} &middot; {{ post.venue }} &middot; {{ post.location }}</p>
+</div>
+</li>
+{% endfor %}
+</ul>
+
+<h2>Teaching</h2>
+<ul class="entries">
+{% for post in site.teaching reversed %}
+<li class="entry">
+<div class="entry__date">{{ post.term }}</div>
+<div class="entry__body">
+<p class="entry__title">{{ post.type }}, <a href="{{ post.url }}">{{ post.title }}</a></p>
+<p class="entry__meta">{{ post.venue }}</p>
+</div>
+</li>
+{% endfor %}
+</ul>
+
+<h2>Software &amp; Data</h2>
+<ul class="cv-plain">
+<li><a href="https://trevorja.github.io/SynHydro/">SynHydro</a>. Python library for stochastic streamflow generation. Lead developer.</li>
+<li><a href="https://github.com/Pywr-DRB/Pywr-DRB">Pywr-DRB</a>. Open-source water management model of the Delaware River Basin. Co-developer.</li>
+<li><a href="https://doi.org/10.5281/zenodo.15101164">Delaware River Basin Probabilistic Daily Streamflow Reconstruction Ensemble, 1945&ndash;2023</a>. Zenodo data release.</li>
+</ul>
+
+<h2>Honors &amp; Awards</h2>
+<ul class="entries">
+<li class="entry"><div class="entry__date">2024</div><div class="entry__body"><p class="entry__line">Best Oral Presentation, Cornell Civil &amp; Environmental Engineering Graduate Research Symposium</p></div></li>
+<li class="entry"><div class="entry__date">2021</div><div class="entry__body"><p class="entry__line">National Science Foundation Graduate Research Fellowship</p></div></li>
+<li class="entry"><div class="entry__date">2020</div><div class="entry__body"><p class="entry__line">First Place, Bureau of Reclamation Intern Webinar Symposium</p></div></li>
+<li class="entry"><div class="entry__date">2018, 2020</div><div class="entry__body"><p class="entry__line">Outstanding Student of the Year, UNM Department of Civil &amp; Environmental Engineering</p></div></li>
+<li class="entry"><div class="entry__date">2019</div><div class="entry__body"><p class="entry__line">First Place, Engineering Ethics Debate, New Mexico Tech</p></div></li>
+</ul>
+
+<h2>Outreach</h2>
+<ul class="cv-plain">
+<li>Regular contributor to the <a href="https://waterprogramming.wordpress.com/">WaterProgramming blog</a>, with tutorials on hydrologic data, statistical methods, optimization, and scientific Python.</li>
+<li><a href="https://github.com/TrevorJA/AquaticAlgorithms">AquaticAlgorithms</a>: materials for an introductory course and internship that introduces high school students to hydrology, water resource systems analysis, and modeling in Python.</li>
+</ul>
+
+<h2>Skills</h2>
+<dl class="cv-skills">
+<dt>Water resource systems analysis</dt>
+<dd>Water management simulation (pywr, Pywr-DRB); stochastic and synthetic streamflow generation; streamflow prediction in ungauged basins and bias correction; multi-objective optimization (MOEAs) and direct policy search; exploratory modeling, scenario discovery, robustness and sensitivity analysis.</dd>
+<dt>Statistics and machine learning</dt>
+<dd>Bayesian inference (PyMC); hierarchical and regression models; copulas; tree-based ensemble methods (gradient boosted trees, BART).</dd>
+<dt>Computing</dt>
+<dd>Python (NumPy, pandas, xarray, scikit-learn, PyMC, Pyomo, matplotlib), R, MATLAB; high-performance computing with MPI and SLURM; Git and GitHub; reproducible, packaged scientific software with documentation in Sphinx and Jupyter Book.</dd>
+<dt>Hydrologic data</dt>
+<dd>USGS NWIS, HyRiver, National Hydrologic Model, National Water Model, Daymet, Microsoft Planetary Computer.</dd>
+</dl>
+
+</div>

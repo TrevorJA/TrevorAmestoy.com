@@ -1,0 +1,7 @@
+{% comment %} Renders a list of {label, url} pairs as a compact row. {% endcomment %}
+{% if include.links %}
+<ul class="link-row">
+  {% for l in include.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}
+  {% if include.summary %}<li><a href="{{ include.summary }}">Summary</a></li>{% endif %}
+</ul>
+{% endif %}

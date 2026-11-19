@@ -4,10 +4,11 @@ collection: teaching
 type: "Graduate Teaching Assistant"
 permalink: /teaching/2024-Spring-ENMGT5920
 venue: "Cornell University, Engineering Management Program"
+term: "Spring 2024"
 date: 2024-01-22
 location: "Ithaca, NY"
 ---
 
-Graduate Teaching Assistant for ENMGT 5920 (Spring 2024), a project-based course in the Engineering Management program covering the product management lifecycle through team "sprints", case studies, and guest lectures from industry product managers.
+ENMGT 5920 is a project-based course in the Engineering Management program that covers the product management lifecycle through team "sprints", case studies, and guest lectures from industry product managers.
 
-Responsibilities included coordinating a team of graders, grading sprint deliverables, case studies, and in-class activities, and managing student accommodations and course logistics.
+As a teaching assistant I coordinated a team of graders, graded sprint deliverables, case studies, and in-class activities, and managed student accommodations and course logistics.

@@ -1,0 +1,27 @@
+---
+layout: archive
+permalink: /blog/
+title: "Blog"
+author_profile: true
+redirect_from:
+  - /year-archive/
+  - /wordpress/blog-posts/
+---
+
+<p>Copies of posts I have written for the <a href="https://waterprogramming.wordpress.com/">WaterProgramming blog</a>: tutorials and notes on hydrologic data, modeling, and Python.</p>
+
+{% assign written_year = "" %}
+{% for post in site.posts %}
+{% capture year %}{{ post.date | date: "%Y" }}{% endcapture %}
+{% if year != written_year %}
+{% unless forloop.first %}</ul>{% endunless %}
+<h2 id="{{ year }}" class="year-heading">{{ year }}</h2>
+<ul class="entries entries--compact">
+{% assign written_year = year %}
+{% endif %}
+<li class="entry">
+<div class="entry__date">{{ post.date | date: "%b %-d" }}</div>
+<div class="entry__body"><p class="entry__title"><a href="{{ post.url }}">{{ post.title }}</a></p></div>
+</li>
+{% endfor %}
+</ul>

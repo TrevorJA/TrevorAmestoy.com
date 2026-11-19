@@ -1,0 +1,775 @@
+/* ==========================================================================
+   SITE-SPECIFIC STYLES
+   Overrides of the base theme plus the components used on the home,
+   publications, software, talks, blog and CV pages.
+   ========================================================================== */
+
+$content-measure: 43rem;
+$heading-color: #14181b;
+$tint: #f2f4f5;
+
+/*
+   Base
+   ========================================================================== */
+
+body {
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: $heading-color;
+  font-weight: 600;
+}
+
+.page__title {
+  margin-bottom: 0.9em;
+  font-size: $type-size-3;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+/* keep running text to a readable line length */
+.page .page__inner-wrap,
+.archive > * {
+  max-width: $content-measure;
+}
+
+.page__content,
+.archive {
+  h2 {
+    margin-top: 2.2em;
+    padding-bottom: 0;
+    border-bottom: 0;
+    font-size: 1.2em;
+  }
+
+  h3 {
+    margin-top: 1.6em;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+  }
+}
+
+/* flatter inline code */
+p > code,
+a > code,
+li > code,
+figcaption > code,
+td > code {
+  border: 0;
+  box-shadow: none;
+  background: $tint;
+}
+
+.note {
+  color: $muted-color;
+  font-size: 0.85em;
+}
+
+/* author line on a talk's own page */
+.page__authors {
+  margin: -0.6em 0 1.2em;
+  font-size: 0.9em;
+}
+
+/* header metadata and links on individual paper, talk and course pages
+   (the theme floats .page__meta, which pushed the link row beside it) */
+.page .page__inner-wrap header {
+  .page__meta {
+    float: none;
+    width: auto;
+    margin: -0.6em 0 1.4em;
+  }
+
+  .page__meta + .link-row {
+    margin-top: -1em;
+  }
+
+  .link-row {
+    margin: -0.6em 0 1.6em;
+  }
+}
+
+/*
+   Masthead
+   ========================================================================== */
+
+.masthead {
+  border-bottom: 1px solid $border-color;
+}
+
+.masthead__inner-wrap {
+  padding: 0.6em 1em;
+}
+
+.masthead__menu-item--lg a {
+  color: $heading-color;
+  letter-spacing: -0.01em;
+}
+
+.greedy-nav {
+  .visible-links a:before {
+    height: 2px;
+    background: $accent-color;
+  }
+
+  .masthead__menu-item--current a {
+    color: $heading-color;
+
+    &:before {
+      -webkit-transform: scaleX(1);
+          -ms-transform: scaleX(1);
+              transform: scaleX(1);
+    }
+  }
+
+  /* menu button shown when the links do not fit */
+  button {
+    background-color: transparent;
+  }
+
+  .navicon,
+  .navicon:before,
+  .navicon:after {
+    background: $text-color;
+  }
+
+  /* open state: the middle bar disappears and the other two form an X */
+  .close .navicon {
+    background: transparent;
+  }
+
+  .hidden-links a:hover {
+    background: $tint;
+  }
+}
+
+/*
+   Sidebar
+   ========================================================================== */
+
+.author__avatar img {
+  max-width: 150px;
+  border-radius: $border-radius;
+
+  @include breakpoint($large) {
+    padding: 0;
+    border: 0;
+  }
+}
+
+.sidebar .author__name {
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.author__bio {
+  color: $muted-color;
+  line-height: 1.45;
+}
+
+.author__urls-wrapper {
+  cursor: default;
+}
+
+/* The theme's script hides this list on narrower screens, expecting a
+   "Follow" button to reveal it. The button is gone, so keep the list visible. */
+.author__urls {
+  display: block !important;
+
+  li {
+    margin: 0 0 0.45em;
+    color: $muted-color;
+    font-size: $type-size-6;
+    line-height: 1.4;
+  }
+
+  a {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    color: $text-color;
+    font-size: inherit;
+
+    &:hover {
+      color: $accent-color;
+      text-decoration: none;
+    }
+  }
+
+  .fas,
+  .fab,
+  .ai {
+    color: $muted-color;
+  }
+}
+
+/* below the desktop breakpoint the profile links sit in a row under the name */
+@media (max-width: $large - 1px) {
+  .sidebar {
+    margin-bottom: 1.5em;
+    padding-bottom: 1em;
+    border-bottom: 1px solid $border-color;
+  }
+
+  .author__avatar {
+    width: 64px;
+
+    img {
+      max-width: 64px;
+    }
+  }
+
+  .author__content {
+    padding-right: 0;
+    line-height: 1.3;
+  }
+
+  .author__urls-wrapper {
+    display: block;
+    clear: both;
+    padding-top: 0.75em;
+  }
+
+  .author__urls {
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    z-index: auto;
+
+    &:before,
+    &:after {
+      display: none;
+    }
+
+    li {
+      display: inline-block;
+      margin: 0 1em 0.35em 0;
+      font-size: 0.8rem;
+    }
+  }
+}
+
+/*
+   Footer
+   ========================================================================== */
+
+.page__footer {
+  color: $muted-color;
+  background-color: #f7f8f9;
+  border-top: 1px solid $border-color;
+
+  footer {
+    margin-top: 1.25em;
+    padding-bottom: 1.25em;
+  }
+}
+
+.site-footer {
+  font-size: $type-size-6;
+}
+
+.site-footer__links {
+  margin: 0 0 0.4em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: inline-block;
+    margin: 0 1.25em 0 0;
+  }
+}
+
+.site-footer__copyright {
+  margin: 0;
+}
+
+/*
+   Page meta, tags, post navigation
+   ========================================================================== */
+
+.page__meta,
+.page__date {
+  color: $muted-color;
+}
+
+.page__taxonomy-item {
+  padding: 2px 8px;
+  border-color: $border-color;
+}
+
+.pagination--pager {
+  border-color: $border-color;
+  color: $link-color;
+
+  &:hover {
+    background-color: $link-color;
+  }
+}
+
+/*
+   Link rows: short lists of related links separated by dots
+   ========================================================================== */
+
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0.3em 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8em;
+
+  li {
+    margin: 0;
+
+    & + li:before {
+      content: "\00b7";
+      margin: 0 0.5em;
+      color: $muted-color;
+    }
+  }
+
+  @media (max-width: 640px) {
+    font-size: 0.88em;
+    line-height: 2;
+  }
+}
+
+/*
+   Home: selected work panels
+   ========================================================================== */
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 1.1em;
+  margin: 1.2em 0 0.8em;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.work-panel {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background: #fff;
+
+  &__figure {
+    display: block;
+    border-bottom: 1px solid $border-color;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: $border-radius $border-radius 0 0;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    padding: 0.8em 0.9em 0.9em;
+  }
+
+  p.work-panel__kind {
+    margin: 0 0 0.2em;
+    color: $muted-color;
+    font-size: 0.78rem;
+  }
+
+  h3.work-panel__title {
+    margin: 0 0 0.35em;
+    font-size: 1em;
+    font-weight: 600;
+    line-height: 1.25;
+
+    a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  p.work-panel__text {
+    margin: 0 0 0.7em;
+    font-size: 0.82em;
+    line-height: 1.45;
+  }
+
+  /* pin the links to the bottom so the three panels line up */
+  .link-row {
+    margin-top: auto;
+  }
+
+  /* on phones each panel becomes a compact row: figure left, text right */
+  @media (max-width: 640px) {
+    flex-direction: row;
+    align-items: stretch;
+
+    &__figure {
+      flex: 0 0 38%;
+      border-bottom: 0;
+      border-right: 1px solid $border-color;
+
+      img {
+        height: 100%;
+        object-fit: cover;
+        border-radius: $border-radius 0 0 $border-radius;
+      }
+    }
+
+    &__body {
+      padding: 0.6em 0.8em;
+    }
+  }
+}
+
+/*
+   Publications: numbered formal list
+   ========================================================================== */
+
+.pub-list {
+  margin: 0.6em 0 0;
+  padding-left: 2.1em;
+
+  > li {
+    margin: 0 0 1.15em;
+    padding-left: 0.3em;
+    line-height: 1.5;
+  }
+
+  /* same indent as the numbered list, without the numbers */
+  &--unnumbered {
+    list-style: none;
+  }
+}
+
+.pub__cite {
+  font-size: 0.93em;
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* citation block on a publication's own page */
+.pub-citation {
+  margin: 0 0 1.5em;
+  padding: 0.1em 0 0.1em 1em;
+  border-left: 3px solid $border-color;
+  font-size: 0.9em;
+}
+
+/*
+   Dated entry lists (talks, teaching, blog, CV)
+   ========================================================================== */
+
+.entries {
+  margin: 0.4em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 5.6em 1fr;
+  grid-column-gap: 1.2em;
+  margin: 0;
+  padding: 0.7em 0;
+  border-top: 1px solid $border-color;
+
+  &:first-child {
+    border-top: 0;
+    padding-top: 0.3em;
+  }
+
+  &__date {
+    padding-top: 0.12em;
+    color: $muted-color;
+    font-size: 0.82em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  &__body {
+    min-width: 0;
+
+    ul:not(.link-row) {
+      margin: 0.4em 0 0;
+      padding-left: 1.1em;
+      list-style: disc;
+      font-size: 0.88em;
+
+      li {
+        margin-bottom: 0.2em;
+      }
+    }
+  }
+
+  p.entry__title {
+    margin: 0;
+    font-size: 0.97em;
+    font-weight: 600;
+    line-height: 1.35;
+
+    a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  p.entry__meta {
+    margin: 0.15em 0 0;
+    color: $muted-color;
+    font-size: 0.85em;
+    line-height: 1.45;
+  }
+
+  /* author line under a presentation title */
+  p.entry__authors {
+    color: $text-color;
+  }
+
+  p.entry__line {
+    margin: 0;
+    font-size: 0.9em;
+    line-height: 1.45;
+  }
+}
+
+.entries--compact {
+  margin-bottom: 0.5em;
+
+  .entry {
+    padding: 0.38em 0;
+    border-top: 0;
+  }
+
+  p.entry__title {
+    font-weight: 400;
+  }
+}
+
+/* year headings on the blog list */
+.archive .year-heading {
+  margin: 1.6em 0 0.3em;
+}
+
+/*
+   Software page: figure + description rows
+   ========================================================================== */
+
+.sw-entry {
+  display: grid;
+  grid-template-columns: 15em 1fr;
+  grid-column-gap: 1.6em;
+  padding: 0.6em 0 1.6em;
+
+  & + & {
+    padding-top: 1.6em;
+    border-top: 1px solid $border-color;
+  }
+
+  @media (max-width: 700px) {
+    grid-template-columns: 1fr;
+    grid-row-gap: 0.9em;
+  }
+
+  &__figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+  }
+
+  h2 {
+    margin: 0 0 0.15em;
+    font-size: 1.2em;
+  }
+
+  p {
+    margin-bottom: 0.6em;
+    font-size: 0.93em;
+  }
+
+  p.sw-entry__role {
+    margin: 0 0 0.6em;
+    color: $muted-color;
+    font-size: 0.82em;
+  }
+
+  .link-row {
+    font-size: 0.85em;
+  }
+}
+
+/*
+   CV
+   ========================================================================== */
+
+$cv-date-col: 8.2em;
+$cv-gap: 1.2em;
+
+.cv {
+  h2 {
+    margin: 2.2em 0 0.5em;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid $text-color;
+    font-size: 0.8rem;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  > h2:first-of-type {
+    margin-top: 0.5em;
+  }
+
+  h3 {
+    margin: 1.2em 0 0.4em;
+    font-size: 0.88rem;
+    font-weight: 600;
+  }
+
+  .entry {
+    grid-template-columns: $cv-date-col 1fr;
+    grid-column-gap: $cv-gap;
+    border-top: 0;
+    padding: 0.5em 0;
+  }
+
+  /* on a CV, linked titles read as text; the link shows on hover */
+  p.entry__title a,
+  .pub__cite a {
+    color: $text-color;
+
+    &:hover {
+      color: $link-color;
+    }
+  }
+
+  .pub-list > li {
+    margin-bottom: 0.7em;
+  }
+
+  .cv-plain {
+    margin: 0.4em 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9em;
+
+    li {
+      margin-bottom: 0.45em;
+    }
+  }
+
+  .cv-skills {
+    margin: 0.4em 0 0;
+
+    dt {
+      margin-top: 0.6em;
+      font-size: 0.9em;
+      font-weight: 600;
+    }
+
+    dd {
+      margin: 0.1em 0 0;
+      font-family: inherit;
+      font-size: 0.88em;
+    }
+  }
+
+  /* sections without dates line up with the text column of dated entries
+     (the plain list is set at 0.9em, so its offset is scaled to match) */
+  .cv-skills {
+    margin-left: $cv-date-col + $cv-gap;
+  }
+
+  .cv-plain {
+    margin-left: ($cv-date-col + $cv-gap) / 0.9;
+  }
+
+  @media (max-width: 560px) {
+    .cv-plain,
+    .cv-skills {
+      margin-left: 0;
+    }
+  }
+}
+
+/* name and contact line that only appears on a printed CV */
+.cv-print-header {
+  display: none;
+}
+
+/*
+   Phones: dated lists stack the date above the entry
+   ========================================================================== */
+
+@media (max-width: 560px) {
+  .entry,
+  .cv .entry {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*
+   Figures in page content
+   ========================================================================== */
+
+.page__content img {
+  border-radius: $border-radius;
+}
+
+/* gallery thumbnails are cropped square so the grid has no gaps */
+.page__content figure.third > a img {
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/*
+   Print: let the CV print cleanly
+   ========================================================================== */
+
+@media print {
+  .masthead,
+  .sidebar,
+  .page__footer {
+    display: none !important;
+  }
+
+  .archive,
+  .page {
+    width: 100% !important;
+    max-width: none;
+    float: none;
+    padding: 0;
+  }
+
+  .cv-print-header {
+    display: block;
+    margin-bottom: 1em;
+    font-size: 0.9em;
+  }
+}

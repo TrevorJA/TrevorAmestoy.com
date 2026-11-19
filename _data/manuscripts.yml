@@ -1,0 +1,9 @@
+# Manuscripts that are submitted but not yet published.
+# Shown on the Publications page and the CV.
+- authors: "<b>Amestoy, T. J.</b>, &amp; Reed, P. M."
+  status: "in review"
+  title: "Exploratory modeling to better understand how changing drought extremes may shape water supply vulnerabilities in the Delaware River Basin"
+  venue: "Journal of Hydrology: Regional Studies"
+  links:
+    - label: "Related talk (AGU 2025)"
+      url: "/talks/2025-AGU"

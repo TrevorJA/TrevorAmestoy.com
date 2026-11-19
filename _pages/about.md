@@ -1,43 +1,72 @@
 ---
 permalink: /
 title: "About me"
-excerpt: "About me"
+excerpt: "Trevor Amestoy is a Ph.D. candidate at Cornell University studying water resource systems under deep uncertainty."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-Hi, welcome to my site.
+Hi, I'm Trevor. Welcome to my site.
 
-I am a Ph.D. Candidate in Civil and Environmental Engineering at Cornell University, working in the [Reed Research Group](https://reed.cee.cornell.edu/) and supported by an NSF Graduate Research Fellowship. My research focuses on understanding and managing risks to water resource systems under deeply uncertain hydroclimatic and socioeconomic conditions, with the Delaware River Basin as my primary case study.
+I am a Ph.D. candidate in Civil and Environmental Engineering at Cornell University (expected 2027), where I work with Prof. Patrick Reed in the [Reed Research Group](https://reed.cee.cornell.edu/) and am supported by an NSF Graduate Research Fellowship. My research focuses on understanding and managing risks to water resource systems under deeply uncertain hydroclimatic and socioeconomic conditions, with the Delaware River Basin as my primary case study.
 
-# Research
+## Research
 
-Broadly, I use computational methods to support decision making for water resource systems under conditions of deep uncertainty. My work combines water management simulation, stochastic and statistical hydrology, Bayesian methods, and multi-objective optimization. Recent focus areas include:
+My work combines water management simulation, stochastic and statistical hydrology, Bayesian methods, and multi-objective optimization. Recent focus areas include:
 
 - Probabilistic streamflow reconstruction and prediction in ungauged basins
 - Stochastic (synthetic) streamflow generation for stress-testing water systems
 - Open-source water management modeling of the Delaware River Basin
 - Exploratory modeling and scenario discovery for drought risk assessment
 
-My first-author paper, [*Integrated river basin assessment framework combining probabilistic streamflow reconstruction, Bayesian bias correction, and drought storyline analysis*](/publication/2026-Amestoy-et-al-IntegratedFramework) (*Environmental Modelling & Software*, 2026), develops a framework for stress-testing the modern Delaware River Basin's operating policies against a reconstruction of the 1960s drought of record. See my [publications](/publications/) for more.
+My papers are listed under [Publications](/publications/), and conference presentations under [Talks](/talks/).
 
-# Software & Projects
+## Software & data
 
-I support open-access science and try to release the tools I build. A few highlights (see the full list on my [Projects page](/projects/)):
+I support open-access science and try to release the tools and data I build. A few highlights:
 
-- [**SynHydro**](https://trevorja.github.io/SynHydro/) — A Python library for stochastic streamflow generation. It provides parametric, hybrid, and non-parametric generators (Thomas-Fiering, Matalas, ARFIMA, Kirsch, phase randomization, KNN bootstrap, hidden Markov models, and more) under a unified scikit-learn-style `fit()`/`generate()` API, along with disaggregation, validation, drought analysis, and plotting tools. [GitHub](https://github.com/TrevorJA/SynHydro)
-- [**Pywr-DRB**](https://github.com/Pywr-DRB/Pywr-DRB) — An open-source water management model for water availability and drought risk assessment in the Delaware River Basin, which I co-develop. [Documentation](https://pywr-drb.github.io/Pywr-DRB/)
-- [**DRB Streamflow Reconstruction Ensemble**](https://doi.org/10.5281/zenodo.15101164) — A 1,000-member probabilistic reconstruction of daily streamflows at 33 locations across the Delaware River Basin, 1945–2023.
-- [**AquaticAlgorithms**](https://github.com/TrevorJA/AquaticAlgorithms) — Materials for an introductory course/internship on water resource systems analysis for high school students.
+<div class="work-grid">
 
-I am also a frequent contributor to the [WaterProgramming blog](https://waterprogramming.wordpress.com/), where I post tutorials on hydrologic data, modeling, and Python; copies of my posts are collected under [Blog Posts](/year-archive/).
+<div class="work-panel">
+<a class="work-panel__figure" href="/projects/#synhydro"><img src="/images/work/synhydro_generators.png" alt="Matrix of the streamflow generation methods in SynHydro, arranged by method family and timescale"></a>
+<div class="work-panel__body">
+<p class="work-panel__kind">Python library</p>
+<h3 class="work-panel__title"><a href="/projects/#synhydro">SynHydro</a></h3>
+<p class="work-panel__text">Stochastic streamflow generation, with many methods from the literature behind one interface.</p>
+<ul class="link-row"><li><a href="https://trevorja.github.io/SynHydro/">Docs</a></li><li><a href="https://github.com/TrevorJA/SynHydro">GitHub</a></li></ul>
+</div>
+</div>
 
-# Personal Background
+<div class="work-panel">
+<a class="work-panel__figure" href="/projects/#pywr-drb"><img src="/images/work/pywrdrb_map.jpg" alt="Map of the upper Delaware River Basin showing the New York City reservoirs, the NYC diversion, and the Montague flow target"></a>
+<div class="work-panel__body">
+<p class="work-panel__kind">Simulation model</p>
+<h3 class="work-panel__title"><a href="/projects/#pywr-drb">Pywr-DRB</a></h3>
+<p class="work-panel__text">Open-source water management model of the Delaware River Basin, for water availability and drought risk assessment.</p>
+<ul class="link-row"><li><a href="https://pywr-drb.github.io/Pywr-DRB/">Docs</a></li><li><a href="https://github.com/Pywr-DRB/Pywr-DRB">GitHub</a></li></ul>
+</div>
+</div>
 
-I was raised in New Mexico, and attended NM public schools until 2021 (Rio Rancho High & UNM).
+<div class="work-panel">
+<a class="work-panel__figure" href="/projects/#reconstruction"><img src="/images/work/reconstruction_drought.jpg" alt="Simulated New York City reservoir storage and releases during the reconstructed 1960s drought, from Amestoy et al. (2026), Fig. 8"></a>
+<div class="work-panel__body">
+<p class="work-panel__kind">Data release</p>
+<h3 class="work-panel__title"><a href="/projects/#reconstruction">DRB Streamflow Reconstruction Ensemble</a></h3>
+<p class="work-panel__text">A 1,000-member probabilistic reconstruction of daily streamflow at 33 locations, 1945&ndash;2023.</p>
+<ul class="link-row"><li><a href="https://doi.org/10.5281/zenodo.15101164">Zenodo</a></li><li><a href="/publication/2026-Amestoy-et-al-IntegratedFramework">Paper</a></li></ul>
+</div>
+</div>
 
-I have a B.S. in Civil Engineering with a concentration in water resources from the University of New Mexico. Before Cornell I was fortunate to work in a variety of hydrologic contexts, including the UNM Center for Water & Environment, the Great Dismal Swamp via an NSF-funded REU at Virginia Tech, and the Bureau of Reclamation's Brackish Groundwater National Desalination Research Facility.  
+</div>
 
-In my free time, I go trail running and cycling when the Ithaca weather allows. Otherwise, I enjoy reading Sci-Fi and making [generative art](/portfolio/).
+There is more on each of these on the [Software](/projects/) page. I am also a frequent contributor to the [WaterProgramming blog](https://waterprogramming.wordpress.com/), where I post tutorials on hydrologic data, modeling, and Python; copies of my posts are collected under [Blog](/blog/).
+
+## Personal background
+
+I was raised in New Mexico and am a product of NM public schools, from Rio Rancho High through the University of New Mexico, where I earned a B.S. in Civil Engineering with a concentration in water resources in 2021.
+
+Before Cornell I got to work in a few different corners of hydrology: stream nutrient research at the UNM Center for Water & Environment, peatland hydrology in the Great Dismal Swamp through an NSF-funded REU at Virginia Tech, and desalination research at the Bureau of Reclamation's Brackish Groundwater National Desalination Research Facility.
+
+In my free time, I go trail running and cycling when the Ithaca weather allows. Otherwise, I enjoy reading Sci-Fi and making [algorithmic art](/portfolio/).

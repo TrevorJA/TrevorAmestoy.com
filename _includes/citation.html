@@ -1,0 +1,5 @@
+{% comment %}
+  Formats one publication as a citation. Expects `post` to be a publication
+  document. Pass link=true to link the title to the DOI.
+{% endcomment %}
+{{ post.authors }} ({{ post.year }}). {% if include.link and post.paperurl %}<a href="{{ post.paperurl }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}. <i>{{ post.venue }}</i>{% if post.details %}, {{ post.details }}{% endif %}.
