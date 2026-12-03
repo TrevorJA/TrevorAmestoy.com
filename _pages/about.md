@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "About me"
-excerpt: "Trevor Amestoy is a Ph.D. candidate at Cornell University studying water resource systems under deep uncertainty."
+excerpt: "Trevor Amestoy is a Ph.D. Candidate at Cornell University studying water resource systems under uncertainty."
 author_profile: true
 redirect_from:
   - /about/
@@ -10,7 +10,7 @@ redirect_from:
 
 Hi, I'm Trevor. Welcome to my site.
 
-I am a Ph.D. candidate in Civil and Environmental Engineering at Cornell University (expected 2027), where I work with Prof. Patrick Reed in the [Reed Research Group](https://reed.cee.cornell.edu/) and am supported by an NSF Graduate Research Fellowship. My research focuses on understanding and managing risks to water resource systems under deeply uncertain hydroclimatic and socioeconomic conditions, with the Delaware River Basin as my primary case study.
+I am a Ph.D. Candidate in Civil and Environmental Engineering at Cornell University (expected 2027), where I work with Prof. Patrick Reed in the [Reed Research Group](https://reed.cee.cornell.edu/) and am supported by an NSF Graduate Research Fellowship. My research focuses on understanding and managing risks to water resource systems under uncertainty. 
 
 ## Research
 
