@@ -9,8 +9,6 @@ tags:
   - Hydrology
 ---
 
-## Motivation
-
 Those familiar with this blog, and our research more broadly, will be familiar with the concept of synthetic streamflow generation (AKA stochastic generation, stochastic streamflow synthesis).  
 
 Several WaterProgramming posts have been made on the topic of synthetic generation and these post will be helpful for anyone who is unfamiliar with the motivation for, and usage of, stochastic streamflow ensembles in water resources planning. To point to just a few:

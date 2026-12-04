@@ -8,8 +8,6 @@ tags:
   - Infrastructure Pathways
 ---
 
-## Introduction
-
 When approaching a new dataset, the complexity may be daunting. If patterns in the data are not readily apparent, one potential first-step would be to cluster the data and search for groupings. Clustering data, or cluster analysis, can reveal relationships between the observations and provide insight into the data.
 
 ![Unlabeled scatter of points before clustering and the same points grouped into three colored clusters after clustering](/images/posts/clustering_graphic.png)

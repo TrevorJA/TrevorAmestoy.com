@@ -8,8 +8,6 @@ tags:
   - python
 ---
 
-## Motivation
-
 Copulas are functions that link marginal distributions to form joint distributions. They separate the modeling of individual variables (marginals) from their dependence structure. This is particularly useful when dealing with non-normal data or when you want to preserve relationships between the variables. 
 
 We have previously seen copula-related posts on this blog: 

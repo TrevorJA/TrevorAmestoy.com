@@ -8,8 +8,6 @@ tags:
   - PywrDRB
 ---
 
-## Motivation:
-
 State of the art LLMs are rapidly changing the way we interact with code and our models. 
 
 ~*Insert any-number of news headlines describing major economic/software/societal shifts attributable to Claude or ChatGPT.*

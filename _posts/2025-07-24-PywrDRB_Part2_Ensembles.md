@@ -9,8 +9,6 @@ tags:
   - Delaware River Basin
 ---
 
-## Motivation
-
 We recently posted ["Introducing Pywr-DRB - Part 1"](https://waterprogramming.wordpress.com/2025/07/09/introducing-pywr-drb-part-1/) where we highlighted the latest 2.0 version of our Pywr-DRB model. 
 
 Pywr-DRB is designed to simulate water resource systems operations in the Delaware River Basin (DRB) under different flow conditions. The current Pywr-DRB package includes 9 different streamflow datasets which can be used to run different simulations. 

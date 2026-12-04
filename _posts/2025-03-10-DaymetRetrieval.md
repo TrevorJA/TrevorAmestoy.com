@@ -7,8 +7,6 @@ tags:
   - Python
 ---
 
-## Motivation:
-
 Daymet is one of those datasets that shows up in countless environmental contexts. 
 
 When you search online "how to get daymet data" you will likely end up on the [ORNL website describing their RESTful API](https://daymet.ornl.gov/web_services) retrieval process. You might also find ways to download complete Daymet datafiles manually, which is likely way more than you are looking for.

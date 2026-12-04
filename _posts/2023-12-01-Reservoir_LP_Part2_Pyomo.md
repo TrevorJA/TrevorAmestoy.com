@@ -9,7 +9,6 @@ tags:
   - Reservoir Operations
 ---
 
-### Introduction
 Previously, in [Part 1](/posts/2023/10/ReservoirLP1/) I used a very simple reservoir operations scenario to demonstrate some linear programming (LP) concepts.
 
 After some feedback on my initial formulation I went back and revised the formulation to make sure that (1) both reservoir releases and storage levels are optimized simultaneously and (2) the LP handles decisions over multiple timesteps (1,...,N) during optimization.  Definitely look back at [Part 1](/posts/2023/10/ReservoirLP1/) for more context.

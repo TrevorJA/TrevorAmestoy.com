@@ -8,8 +8,6 @@ tags:
   - Root Finding
 ---
 
-## Motivation
-
 Finding the zero(s), or "root(s)", of an equation is often necessary in engineering or mathematical problems. Fortunately for us, there are a suite of different pre-packaged root finding algorithms available for different programming languages. Julie Quinn wrote a blog post in 2016 summarizing some of the root finding tools available in MATLAB, R, Python, and C++ which can be found [here](https://waterprogramming.wpcomstaging.com/2016/08/18/root-finding-in-matlab-r-python-and-c/).
 
 Although these tools make the process of finding the root of an equation quick and easy, it is important for users to have some basic knowledge regarding the numerical methods being used.

@@ -9,8 +9,6 @@ tags:
   - National Water Model
 ---
 
-## Motivation
-
 When building a reservoir simulation model, it is important to validate the model dynamics (e.g., storage and releases) relative to past historical operations. However, these outcomes can be very dependent on the accuracy of the inflow data used to run the simulation. 
 
 Assuming you have access to gauged reservoir inflow data, it is very likely that the gauge does not capture *all* of the streamflow into the reservoir since the gauge likely only captures a fraction of the total reservoir catchment. 

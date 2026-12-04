@@ -10,8 +10,6 @@ tags:
   - Hydrology
 ---
 
-## Motivation
-
 This is the second post in a series which was [started by Dave last week](https://waterprogramming.wpcomstaging.com/2023/05/16/building-the-reed-group-figure-library-part-1-visualizations-supporting-moea-diagnostics/) and seeks to make a library of plotting functions for common visualization tasks. In this post, I share some plotting functions I have developed for synthetic streamflow diagnostic visualizations.
 
 A thorough review of synthetic streamflow verification is outside the scope of this post, but in short we want to verify that the synthetic timeseries have statistical properties similar to the historic streamflow. Additionally, we want to see that the synthetic timeseries reflect the range of internal variability present in the basin by showing that a large synthetic ensemble envelopes the limited historic observations.
